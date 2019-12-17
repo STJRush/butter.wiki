@@ -2,6 +2,6 @@ There is a perfect temperature to study at (21-23°C). Students love to complain
 
 This device will also tell students when leaving the room last class the temperature outside. It will either tell them to wrap up and pop on a hat or to slap a bit of sun cream on and enjoy the sunny evening
 
-Video : https://drive.google.com/file/d/1EIsmEnx7vtkv2-sfEi5uB5fN34TCosVy/view?usp=sharing
+Video : https://www.youtube.com/watch?v=jgl3suXcmCE
 Report : 
 
