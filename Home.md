@@ -6,3 +6,6 @@ Welcome to the butter wiki!
 * A picture of your project
 * A link to your report glitch page
 * A link to your video
+
+
+![know more](https://github.com/STJRush/butter/blob/master/test/know%20more.jfif)
