@@ -4,4 +4,4 @@ Presentation: https://docs.google.com/presentation/d/1PdOJ6EeFeoM-aO2DINzU-oXcu6
 
 <br> Report Page: _______________
 
-<br> Video: 
+<br> Video is in the presentation.
